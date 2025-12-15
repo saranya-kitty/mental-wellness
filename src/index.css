@@ -1,0 +1,36 @@
+:root{
+  --bg: #0f172a;
+  --card: #0b1220;
+  --accent: #7c3aed;
+  --muted: #94a3b8;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, Arial, sans-serif;
+  background: linear-gradient(180deg, #071029 0%, #081025 100%);
+  color: #e6eef8;
+  -webkit-font-smoothing:antialiased;
+}
+.app{
+  max-width:1000px;
+  margin:24px auto;
+  padding:20px;
+}
+.grid{
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:16px;
+}
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+h1{margin:0 0 12px 0}
+button{cursor:pointer;padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:white}
+.small{font-size:0.9rem;color:var(--muted)}
+textarea{width:100%;min-height:80px;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+input, select{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
